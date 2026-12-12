@@ -1,0 +1,14 @@
+.env
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+node_modules/
+dist/
+backend/storage/*
+!backend/storage/.gitkeep
+
+*.log
+nul
+.vite/
+*.pdf
